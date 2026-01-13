@@ -1,0 +1,4 @@
+order_id,user_id,name,city,category,amount,amount_level,date,month
+1,1,Mohamed,AGADIR,Tech,100.0,MEDIUM,2024-01-01,1
+2,1,Mohamed,AGADIR,Tech,200.0,MEDIUM,2024-01-15,1
+5,2,Ahmed,CASA,Food,150.0,MEDIUM,2024-02-10,2
